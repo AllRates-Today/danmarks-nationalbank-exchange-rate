@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-08 by Danmarks Nationalbank — 30 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-09 by Danmarks Nationalbank — 30 rates. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | DKK | reference | 4.5329 |
-| BRL | DKK | reference | 1.1956 |
-| CAD | DKK | reference | 4.8315 |
-| CHF | DKK | reference | 8.0555 |
-| CNY | DKK | reference | 1.0326 |
-| CZK | DKK | reference | 0.3052 |
-| EUR | DKK | reference | 7.4739 |
-| GBP | DKK | reference | 8.9519 |
-| HKD | DKK | reference | 0.8799 |
-| HUF | DKK | reference | 0.02027 |
-| IDR | DKK | reference | 0.000375 |
-| ILS | DKK | reference | 2.1079 |
-| INR | DKK | reference | 0.0745 |
-| ISK | DKK | reference | 0.05455 |
-| JPY | DKK | reference | 0.042892 |
-| KRW | DKK | reference | 0.005225 |
-| MXN | DKK | reference | 0.3463 |
-| MYR | DKK | reference | 1.6635 |
-| NOK | DKK | reference | 0.6988 |
-| NZD | DKK | reference | 3.7235 |
-| PHP | DKK | reference | 0.1074 |
-| PLN | DKK | reference | 1.6802 |
-| RON | DKK | reference | 1.3969 |
-| SEK | DKK | reference | 0.6654 |
-| SGD | DKK | reference | 5.3278 |
-| THB | DKK | reference | 0.2035 |
-| TRY | DKK | reference | 0.135 |
-| USD | DKK | reference | 6.8909 |
-| XDR | DKK | reference | 9.2132 |
-| ZAR | DKK | reference | 0.3955 |
+| AUD | DKK | reference | 4.5279 |
+| BRL | DKK | reference | 1.2076 |
+| CAD | DKK | reference | 4.8249 |
+| CHF | DKK | reference | 8.0342 |
+| CNY | DKK | reference | 1.0293 |
+| CZK | DKK | reference | 0.3057 |
+| EUR | DKK | reference | 7.4742 |
+| GBP | DKK | reference | 8.9629 |
+| HKD | DKK | reference | 0.8776 |
+| HUF | DKK | reference | 0.02031 |
+| IDR | DKK | reference | 0.000374 |
+| ILS | DKK | reference | 2.0965 |
+| INR | DKK | reference | 0.0743 |
+| ISK | DKK | reference | 0.05464 |
+| JPY | DKK | reference | 0.042617 |
+| KRW | DKK | reference | 0.005207 |
+| MXN | DKK | reference | 0.347 |
+| MYR | DKK | reference | 1.662 |
+| NOK | DKK | reference | 0.6983 |
+| NZD | DKK | reference | 3.7302 |
+| PHP | DKK | reference | 0.1071 |
+| PLN | DKK | reference | 1.6797 |
+| RON | DKK | reference | 1.3973 |
+| SEK | DKK | reference | 0.6648 |
+| SGD | DKK | reference | 5.3144 |
+| THB | DKK | reference | 0.2028 |
+| TRY | DKK | reference | 0.1345 |
+| USD | DKK | reference | 6.8697 |
+| XDR | DKK | reference | 9.1948 |
+| ZAR | DKK | reference | 0.3948 |
 
 </details>
 
